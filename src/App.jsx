@@ -68,7 +68,7 @@ export default function App() {
     });
 
     if (res.ok) {
-      setOrderStatus('Order saved! Refresh your Supabase orders table to see it live.');
+      setOrderStatus('Thank you! Your order has been placed. We will contact you shortly to confirm your customisation details.');
       setCart([]);
       e.target.reset();
     } else {
